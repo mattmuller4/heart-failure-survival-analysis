@@ -1,0 +1,10 @@
+# Suggested environment (exact original dependency versions were not recorded).
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+jupyter
+jinja2
