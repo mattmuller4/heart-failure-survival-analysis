@@ -1,2 +1,2 @@
 # heart-failure-survival-analysis
-Statistical modeling of heart failure patient outcomes using Kaplan-Meier survival analysis, Cox proportional hazards modeling, and logistic regression.
+Statistical analysis of clinical factors associated with heart failure mortality using hypothesis testing, logistic regression, Kaplan-Meier survival analysis, and log-rank tests.
